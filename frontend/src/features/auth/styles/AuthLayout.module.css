@@ -1,0 +1,203 @@
+.shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: minmax(420px, 5fr) 7fr;
+  background: var(--uui-surface-main);
+}
+
+/* Brand panel */
+.brand {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 40px 56px;
+  color: var(--uui-neutral-0);
+  background: var(--uui-neutral-90);
+}
+
+.motif {
+  position: absolute;
+  right: -110px;
+  bottom: -150px;
+  width: 420px;
+  height: 420px;
+  color: var(--uui-neutral-0);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.logo,
+.mobileLogo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  color: var(--uui-primary-contrast, #fff);
+  background: var(--uui-primary-50);
+}
+
+.wordmark,
+.mobileWordmark {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.pitch {
+  position: relative;
+  max-width: 440px;
+}
+
+.headline {
+  margin: 0 0 12px;
+  font-size: 34px;
+  line-height: 42px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+.lead {
+  margin: 0 0 28px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--uui-neutral-30);
+}
+
+.features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.featureIcon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  color: var(--uui-primary-20);
+  background: rgb(255 255 255 / 8%);
+}
+
+.copyright {
+  position: relative;
+  margin: 0;
+  font-size: 13px;
+  color: var(--uui-neutral-40);
+}
+
+/* Form panel */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.mobileLogo {
+  display: none;
+}
+
+.content {
+  width: 100%;
+  max-width: 440px;
+}
+
+.header {
+  margin-bottom: 28px;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  color: var(--uui-text-primary);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--uui-text-secondary);
+}
+
+.footer {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--uui-divider-light, var(--uui-neutral-20));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 4px;
+  font-size: 14px;
+  color: var(--uui-text-secondary);
+}
+
+@media (max-width: 1100px) {
+  .shell {
+    grid-template-columns: minmax(340px, 2fr) 3fr;
+  }
+
+  .brand {
+    padding: 32px 36px;
+  }
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .brand {
+    display: none;
+  }
+
+  .main {
+    justify-content: flex-start;
+    padding: 32px 20px 40px;
+  }
+
+  .mobileLogo {
+    display: flex;
+    width: 100%;
+    max-width: 440px;
+    margin-bottom: 32px;
+  }
+
+  .mobileWordmark {
+    color: var(--uui-text-primary);
+  }
+
+  .title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
