@@ -7,7 +7,7 @@ import { useAuthFeedback, usePendingAction } from '../hooks'
 import { loginSchema, type LoginFormValues } from '../schemas'
 import { focusFirstInvalid } from '../utils'
 import { FormAlert, type FormResult } from './FormAlert'
-import { FormTextField, PasswordField } from './FormField'
+import { EmailField, PasswordField } from './FormField'
 import { SubmitButton } from './SubmitButton'
 import css from '../styles/AuthForm.module.css'
 
@@ -48,17 +48,7 @@ export function LoginForm() {
     >
       {result && <FormAlert result={result} onClose={() => setResult(null)} />}
 
-      <FormTextField
-        control={control}
-        name="email"
-        id={`${FORM_ID}-email`}
-        label="Email address"
-        type="email"
-        inputMode="email"
-        autoComplete="email"
-        placeholder="name@company.com"
-        isDisabled={isPending}
-      />
+      <EmailField control={control} id={`${FORM_ID}-email`} isDisabled={isPending} />
       <PasswordField
         control={control}
         name="password"

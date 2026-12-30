@@ -30,8 +30,7 @@
   pointer-events: none;
 }
 
-.logo,
-.mobileLogo {
+.logo {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -48,8 +47,7 @@
   background: var(--uui-primary-50);
 }
 
-.wordmark,
-.mobileWordmark {
+.wordmark {
   font-size: 22px;
   font-weight: 600;
   letter-spacing: 0.2px;
@@ -192,7 +190,7 @@
     margin-bottom: 32px;
   }
 
-  .mobileWordmark {
+  .mobileLogo .wordmark {
     color: var(--uui-text-primary);
   }
 

@@ -39,6 +39,17 @@ const FEATURES = [
   { icon: PinIcon, text: 'Verify attendance with geolocation' },
 ]
 
+function BrandLogo({ className = '' }: { className?: string }) {
+  return (
+    <div className={`${css.logo} ${className}`.trim()}>
+      <span className={css.logoMark}>
+        <QrMark width={22} height={22} />
+      </span>
+      <span className={css.wordmark}>AttendX</span>
+    </div>
+  )
+}
+
 interface AuthLayoutProps {
   title: string
   subtitle: string
@@ -51,12 +62,7 @@ export function AuthLayout({ title, subtitle, children, footer }: AuthLayoutProp
     <div className={css.shell}>
       <aside className={css.brand}>
         <QrMark className={css.motif} />
-        <div className={css.logo}>
-          <span className={css.logoMark}>
-            <QrMark width={22} height={22} />
-          </span>
-          <span className={css.wordmark}>AttendX</span>
-        </div>
+        <BrandLogo />
 
         <div className={css.pitch}>
           <h2 className={css.headline}>Every meeting, accounted for.</h2>
@@ -77,12 +83,7 @@ export function AuthLayout({ title, subtitle, children, footer }: AuthLayoutProp
       </aside>
 
       <main className={css.main}>
-        <div className={css.mobileLogo}>
-          <span className={css.logoMark}>
-            <QrMark width={22} height={22} />
-          </span>
-          <span className={css.mobileWordmark}>AttendX</span>
-        </div>
+        <BrandLogo className={css.mobileLogo} />
 
         <div className={css.content}>
           <header className={css.header}>

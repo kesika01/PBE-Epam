@@ -64,6 +64,22 @@ export function FormTextField<T extends FieldValues>({
   )
 }
 
+export function EmailField<T extends FieldValues>(
+  props: Omit<FormTextFieldProps<T>, 'name' | 'label' | 'type' | 'inputMode' | 'autoComplete' | 'placeholder'>,
+) {
+  return (
+    <FormTextField
+      {...props}
+      name={'email' as Path<T>}
+      label="Email address"
+      type="email"
+      inputMode="email"
+      autoComplete="email"
+      placeholder="name@company.com"
+    />
+  )
+}
+
 export function PasswordField<T extends FieldValues>(
   props: Omit<FormTextFieldProps<T>, 'type' | 'icon' | 'iconLabel' | 'onIconClick'>,
 ) {
